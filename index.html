@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manar Abdelhadi | Full Stack Developer</title>
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="description"
+        content="Portfolio of Manar Abdelhadi, a Back End PHP Laravel Developer based in Cairo, Egypt. Specializing in secure, dynamic web applications.">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Manar Abdelhadi<span></span></a>
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-controls" style="display: flex; align-items: center; gap: 15px;">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class='bx bx-moon'></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Snow Animation Container -->
+    <div class="snow-container">
+        <div class="snowflake"></div>
+        <div class="snowflake"></div>
+        <div class="snowflake"></div>
+        <div class="snowflake"></div>
+        <div class="snowflake"></div>
+        <div class="snowflake"></div>
+        <div class="snowflake"></div>
+        <div class="snowflake"></div>
+        <div class="snowflake"></div>
+        <div class="snowflake"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content fade-up" style="text-align: center;">
+                <span class="hero-greeting">Hello, I'm</span>
+                <h1 class="hero-name">Manar <span>Abdelhadi</span></h1>
+                <h2 class="hero-title">I am a <span class="type-effect"
+                        data-words='["Full Stack Developer", "Systems Analyst", "Software Engineer", "Tech & Business Pro"]'></span>
+                </h2>
+                <p class="hero-description" style="margin: 0 auto 40px auto; font-size: 1.1rem; max-width: 800px; text-align: justify; line-height: 1.8;">
+                    MIS Graduate from the Egyptian Russian University with a diverse technical and business foundation. Trained as a PHP & Laravel Backend Developer at ITI and gained real-world banking exposure at CIB. I bring a rare mix of technical depth and business understanding, and I'm eager to join a team where I can build, analyze, and grow.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Contact Me</a>
+                    <a href="#projects" class="btn btn-outline">View Work</a>
+                </div>
+                <div class="social-links" style="justify-content: center;">
+                    <a href="https://github.com/Manar-Abdelhadi" target="_blank" class="social-icon"><i
+                            class='bx bxl-github'></i></a>
+                    <a href="https://www.linkedin.com/in/manar-abdelhadi-194a2129b/" target="_blank" class="social-icon"><i
+                            class='bx bxl-linkedin'></i></a>
+                    <a href="mailto:manarsaid722@gmail.com" class="social-icon"><i class='bx bx-envelope'></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class='bx bx-mouse' style="font-size: 2rem;"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-up">About Me</h2>
+            <div class="about-grid fade-up">
+                <div class="about-img-container">
+                    <div class="about-img-bg"></div>
+                    <!-- Placeholder image, user should replace this -->
+                    <div class="about-img"
+                        style="height: auto; min-height: 300px; background: #ffe0e6; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 20px;">
+                        <img src="images/Manar.jpeg" alt="Manar Abdelhadi"
+                            style="width:100%; height:auto; display: block;"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'bx bx-user\' style=\'font-size: 5rem; color: #ff6b81;\'></i>'">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Versatile Full Stack Developer & Systems Analyst</h3>
+                    <p style="text-align: justify;">
+                        MIS Graduate from the Egyptian Russian University with a diverse technical and business foundation. Trained as a PHP & Laravel Backend Developer at ITI and gained real-world banking exposure at CIB. Skilled in full stack web development, database design, and system analysis, with additional experience in mobile application development, business intelligence, and Power BI dashboards.
+                    </p>
+                    <p style="text-align: justify;">
+                        Familiar with networking concepts including routing, DHCP, DNS, and email servers, alongside a solid grasp of data structures, OOP, and problem solving. Academically grounded in decision support systems, accounting information systems, marketing, project management, data security, and operating systems.
+                    </p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class='bx bx-map'></i>
+                            <span>Cairo, Egypt</span>
+                        </div>
+                        <div class="info-item">
+                            <i class='bx bx-phone'></i>
+                            <span>+20 10 03761887</span>
+                        </div>
+                        <div class="info-item">
+                            <i class='bx bx-envelope'></i>
+                            <span>manarsaid722@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class='bx bxs-graduation'></i>
+                            <span>Bachelor of MIS</span>
+                        </div>
+                    </div>
+                    <div style="margin-top: 30px;">
+                        <a href="https://drive.google.com/file/d/1sMeAZO57cvNuEmB6DY_pdUno4IUQEuEW/view?usp=sharing" target="_blank" class="btn btn-primary"><i class='bx bxs-download'></i> Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title fade-up">Experience & Education</h2>
+            <div class="timeline fade-up">
+
+                <!-- Education -->
+                <div class="timeline-item left">
+                    <div class="content">
+                        <h4>Oct 2022 – Jun 2026</h4>
+                        <h2>Egyptian Russian University</h2>
+                        <p>Bachelor of Management Information System</p>
+                        <p style="font-size: 0.85rem; margin-top: 5px;">Cairo, Badr</p>
+                    </div>
+                </div>
+
+                <!-- Internship 1 -->
+                <div class="timeline-item right">
+                    <div class="content">
+                        <h4>Jul 2024 – Aug 2025</h4>
+                        <h2>Trainee PHP Backend Developer</h2>
+                        <p>Information Technology Institute (ITI)</p>
+                        <ul
+                            style="list-style-type: disc; padding-left: 15px; margin-top: 10px; font-size: 0.9rem; color: var(--text-muted);">
+                            <li>Focusing on PHP, MySQL, OOP, and MVC architecture.</li>
+                            <li>Enhanced dynamic/secure web apps using Laravel.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Internship 2 -->
+                <div class="timeline-item left">
+                    <div class="content">
+                        <h4>Experience</h4>
+                        <h2>Banking Exposure</h2>
+                        <p>Commercial International Bank (CIB)</p>
+                        <ul
+                            style="list-style-type: disc; padding-left: 15px; margin-top: 10px; font-size: 0.9rem; color: var(--text-muted);">
+                            <li>Gained real-world banking exposure and applied business understanding.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title fade-up">My Projects</h2>
+            <div class="projects-grid fade-up">
+
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <a href="https://www.linkedin.com/posts/manar-abdelhadi-194a2129b_graduationproject-python-django-ugcPost-7477044698705014784-fQyO/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEt3WXABiRyG6CDhFyYL-fTCpRJiPs9uG8k" target="_blank" title="View on LinkedIn">
+                            <img src="images/project 1.jfif" alt="IVHEMMS"
+                                onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'bx bx-car\' style=\'font-size: 4rem; color: #888;\'></i>'">
+                        </a>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">IVHEMMS</h3>
+                        <p class="project-desc">AI-powered ERP platform for predictive vehicle maintenance using LSTM models, microservices, and Google Gemini API.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://lnkd.in/enYisrKa" target="_blank" class="link-btn" title="View Code on GitHub"><i class='bx bxl-github'></i></a>
+                            <a href="https://www.linkedin.com/posts/manar-abdelhadi-194a2129b_graduationproject-python-django-ugcPost-7477044698705014784-fQyO/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEt3WXABiRyG6CDhFyYL-fTCpRJiPs9uG8k" target="_blank" class="link-btn" title="View LinkedIn Post"><i class='bx bxl-linkedin'></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <a href="https://github.com/Manar-Abdelhadi/Beauty-Style_Blog.git" target="_blank" title="View on GitHub">
+                            <img src="images/Project 2.png" alt="Beauty & Style Blog"
+                                onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'bx bx-brush\' style=\'font-size: 4rem; color: #888;\'></i>'">
+                        </a>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Beauty & Style Blog</h3>
+                        <p class="project-desc">A dynamic, fully-functional blogging platform tailored for makeup, fashion, and skincare inspiration with secure authentication.</p>
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Bootstrap 5</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Manar-Abdelhadi/Beauty-Style_Blog.git" target="_blank" class="link-btn" title="View Code on GitHub"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <a href="https://github.com/Manar-Abdelhadi/Mental-Health-project.git" target="_blank" title="View on GitHub">
+                            <img src="images/project  3.png" alt="Mental Health Diagnosis System"
+                                onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'bx bx-brain\' style=\'font-size: 4rem; color: #888;\'></i>'">
+                        </a>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Mental Health Diagnosis System</h3>
+                        <p class="project-desc">A desktop app for preliminary mental health assessments and an AI-powered conversational assistant using Google Gemini.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Tkinter</span>
+                            <span class="tag">Gemini AI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Manar-Abdelhadi/Mental-Health-project.git" target="_blank" class="link-btn" title="View Code on GitHub"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Database Management -->
+                <!-- <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/hospital_management.png" alt="Hospital Management"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'bx bx-data\' style=\'font-size: 4rem; color: #888;\'></i>'">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Hospital Management</h3>
+                        <p class="project-desc">Comprehensive database system for managing patient records,
+                            appointments, and staff schedules.</p>
+                        <div class="project-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">ERD Design</span>
+                            <span class="tag">Normalisation</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" title="View Code"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Project 6: Student System -->
+                <!-- <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/university_system.png" alt="University Info System"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'bx bxs-school\' style=\'font-size: 4rem; color: #888;\'></i>'">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">University Info System</h3>
+                        <p class="project-desc">Student information management system with grade tracking and course
+                            registration modules.</p>
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Database</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" title="View Code"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Project 7: Inventory -->
+                <!-- <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/inventory_tracker.png" alt="Inventory Tracker"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'bx bx-box\' style=\'font-size: 4rem; color: #888;\'></i>'">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Inventory Tracker</h3>
+                        <p class="project-desc">Efficient inventory system for tracking pharmaceutical stock levels and
+                            movements.</p>
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">Dashboard</span>
+                            <span class="tag">Reporting</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" title="View Code"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div> -->
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title fade-up">Technical Skills</h2>
+            <div class="skills-container fade-up">
+
+                <div class="skill-category">
+                    <h3><i class='bx bx-code-alt'></i> Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class='bx bxl-html5'></i> HTML5</div>
+                        <div class="skill-item"><i class='bx bxl-css3'></i> CSS3</div>
+                        <div class="skill-item"><i class='bx bxl-javascript'></i> JavaScript</div>
+                        <div class="skill-item"><i class='bx bxl-php'></i> PHP</div>
+                        <div class="skill-item"><i class='bx bx-data'></i> SQL</div>
+                        <div class="skill-item"><i class='bx bxl-python'></i> Python</div>
+                        <div class="skill-item"><i class='bx bx-code'></i> C++</div>
+                        <div class="skill-item"><i class='bx bx-code-curly'></i> C#</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class='bx bx-layer'></i> Frameworks & Technologies</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class='bx bxl-laravel'></i> Laravel</div>
+                        <div class="skill-item"><i class='bx bx-data'></i> MySQL</div>
+                        <div class="skill-item"><i class='bx bx-mobile-alt'></i> Mobile App Dev</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class='bx bx-bar-chart-alt-2'></i> Data & Business Intelligence</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class='bx bxs-bar-chart-alt-2'></i> Power BI</div>
+                        <div class="skill-item"><i class='bx bxs-file'></i> Excel</div>
+                        <div class="skill-item"><i class='bx bx-trending-up'></i> Business Intelligence</div>
+                        <div class="skill-item"><i class='bx bx-data'></i> Database Design</div>
+                        <div class="skill-item">ERD</div>
+                        <div class="skill-item">Schema Design</div>
+                        <div class="skill-item">Data Structures</div>
+                        <div class="skill-item">Normalization</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class='bx bx-sitemap'></i> Systems & Engineering</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">MVC</div>
+                        <div class="skill-item">OOP</div>
+                        <div class="skill-item">UML</div>
+                        <div class="skill-item">SDLC</div>
+                        <div class="skill-item">Agile Methodologies</div>
+                        <div class="skill-item">Systems Analysis</div>
+                        <div class="skill-item">Systems Design</div>
+                        <div class="skill-item">Data-flow Diagrams</div>
+                        <div class="skill-item">Information Systems</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class='bx bx-wrench'></i> Tools & Business Concepts</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class='bx bxl-git'></i> Git/GitHub</div>
+                        <div class="skill-item"><i class='bx bxl-tux'></i> Linux/OS</div>
+                        <div class="skill-item"><i class='bx bx-network-chart'></i> Networking</div>
+                        <div class="skill-item"><i class='bx bx-shield-quarter'></i> Data Security</div>
+                        <div class="skill-item"><i class='bx bx-briefcase'></i> Project Management</div>
+                        <div class="skill-item"><i class='bx bx-line-chart'></i> Business Analysis</div>
+                        <div class="skill-item"><i class='bx bx-building-house'></i> Banking Operations</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class='bx bx-group'></i> Soft Skills</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class='bx bx-user-voice'></i> Communication</div>
+                        <div class="skill-item"><i class='bx bx-group'></i> Teamwork</div>
+                        <div class="skill-item"><i class='bx bx-bulb'></i> Problem Solving</div>
+                        <div class="skill-item"><i class='bx bx-time'></i> Time Management</div>
+                        <div class="skill-item"><i class='bx bx-sync'></i> Adaptability</div>
+                        <div class="skill-item"><i class='bx bx-brain'></i> Critical Thinking</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title fade-up">Get In Touch</h2>
+            <div class="contact-container fade-up">
+
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="icon-box"><i class='bx bx-phone'></i></div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+20 10 03761887</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon-box"><i class='bx bx-envelope'></i></div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>manarsaid722@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon-box"><i class='bx bx-map'></i></div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Cairo, Egypt</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon-box"><i class='bx bxl-linkedin'></i></div>
+                        <div class="contact-details">
+                            <h4>LinkedIn</h4>
+                            <p><a href="https://www.linkedin.com/in/manar-abdelhadi-194a2129b/" target="_blank">View
+                                    Profile</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form action="https://api.web3forms.com/submit" method="POST">
+                        <!-- Replace "YOUR_ACCESS_KEY_HERE" with your Web3Forms access key -->
+                        <input type="hidden" name="access_key" value="ee5bd4f1-7cfa-46c5-bbab-bcdbdd2e91a3">
+                        <div class="form-group">
+                            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" class="form-control" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" class="form-control" placeholder="Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Manar Abdelhadi. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
